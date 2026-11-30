@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Grid Journal — Blog Homepage</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="blog-layout">
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-badge">DGJ</span>
+        <div>
+          <h1>Daily Grid Journal</h1>
+          <p class="tagline">Frontend architecture, layout systems, and practical engineering notes</p>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#featured">Featured</a>
+        <a href="#articles">Articles</a>
+        <a href="#about">About</a>
+        <a href="#newsletter">Subscribe</a>
+      </nav>
+    </header>
+
+    <main class="site-main" id="articles">
+      <article class="featured-post" id="featured">
+        <img
+          src="https://placehold.co/900x420/1e293b/f8fafc?text=Featured+Article+Cover"
+          alt="Illustration of a responsive CSS Grid layout diagram"
+        />
+        <div class="featured-content">
+          <span class="category-tag">Featured Story</span>
+          <h2>Designing Editorial Blog Layouts with Named CSS Grid Areas</h2>
+          <p>
+            Named grid template areas let you map page regions visually in CSS while keeping your HTML
+            semantic and clean. Instead of relying on fragile margin offsets or nested floats, you can
+            rearrange entire sections across desktop, tablet, and mobile viewports.
+          </p>
+          <a href="#articles" class="read-more">Read full article →</a>
+        </div>
+      </article>
+
+      <section class="latest-section" aria-labelledby="latest-heading">
+        <h2 id="latest-heading">Latest Posts</h2>
+        <div class="articles-grid">
+          <article class="post-card">
+            <img
+              src="https://placehold.co/600x320/0f172a/e2e8f0?text=CSS+Grid+Tracks"
+              alt="Diagram showing CSS Grid tracks and grid lines"
+            />
+            <div class="post-body">
+              <span class="category-tag">CSS Grid</span>
+              <h3>Grid Lines, Tracks, and <code>fr</code> Units Explained</h3>
+              <p>Learn how explicit and implicit tracks behave when content grows or shrinks.</p>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <img
+              src="https://placehold.co/600x320/334155/f8fafc?text=Responsive+Breakpoints"
+              alt="Responsive layout preview across multiple screen sizes"
+            />
+            <div class="post-body">
+              <span class="category-tag">Responsive UI</span>
+              <h3>Fluid Breakpoints with <code>minmax()</code> and Media Queries</h3>
+              <p>Combine flexible grid tracks with clean breakpoints so cards adapt smoothly.</p>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <img
+              src="https://placehold.co/600x320/1e3a8a/eff6ff?text=Semantic+HTML5"
+              alt="Semantic HTML5 document outline preview"
+            />
+            <div class="post-body">
+              <span class="category-tag">Accessibility</span>
+              <h3>Structuring Blogs with Semantic HTML5 Landmarks</h3>
+              <p>Pair landmarks like <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;aside&gt;</code> with visual layout.</p>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <img
+              src="https://placehold.co/600x320/065f46/ecfdf5?text=Performance+Tips"
+              alt="Web performance metrics and fast loading visual"
+            />
+            <div class="post-body">
+              <span class="category-tag">Performance</span>
+              <h3>Keeping Static Blog Pages Fast and Predictable</h3>
+              <p>Avoid layout shifts by reserving image dimensions and keeping CSS modular.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <aside class="site-sidebar" id="about">
+      <section class="sidebar-card">
+        <h2>About This Blog</h2>
+        <img
+          src="https://placehold.co/400x200/475569/ffffff?text=Author+Desk"
+          alt="Workspace desk with laptop and notebook"
+        />
+        <p>
+          Written by Teju — sharing hands-on notes from web development practice, layout experiments,
+          and project builds.
+        </p>
+      </section>
+
+      <section class="sidebar-card">
+        <h2>Topics</h2>
+        <ul class="topic-list">
+          <li><a href="#articles">CSS Grid &amp; Flexbox (12)</a></li>
+          <li><a href="#articles">Semantic HTML (8)</a></li>
+          <li><a href="#articles">Responsive Design (9)</a></li>
+          <li><a href="#articles">JavaScript Basics (14)</a></li>
+        </ul>
+      </section>
+
+      <section class="sidebar-card" id="newsletter">
+        <h2>Weekly Digest</h2>
+        <p>Get new articles and layout breakdowns straight to your inbox.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <label for="email-input" class="sr-only">Email address</label>
+          <input id="email-input" type="email" placeholder="you@example.com" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </aside>
+
+    <footer class="site-footer">
+      <p>© 2026 Daily Grid Journal. Built with semantic HTML and CSS Grid.</p>
+      <div class="footer-links">
+        <a href="#featured">Top</a>
+        <a href="#articles">Articles</a>
+        <a href="#about">About</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
